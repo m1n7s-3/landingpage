@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1300px;
+    padding: 100px 15px;
+}
+
+.section-title {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-text {
+    font-size: 20px;
+    line-height: 30px;
+
+}
+
+.nav-menu {
+    background-color: #121212;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+
+}
+
+.logo {}
+
+.menu-items {
+    float: right;
+}
+
+.menu-item {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 25px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    text-shadow: 0 0 10px white;
+    transform: scale(1.05);
+}
+
+.header {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.header-bg {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#d98580, #fccb9a);
+    position: relative;
+    overflow: hidden;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+
+}
+
+.header-title {
+    color: white;
+    font-size: 100px;
+    width: max-content;
+    text-shadow: 10px 10px #de6262;
+    margin-bottom: 100px;
+}
+
+.header-btn {
+    color: black;
+    background: white;
+    text-decoration: none;
+    padding: 30px;
+    border-radius: 50px;
+    box-shadow: 10px 10px #de6262;
+}
+
+.circle1 {
+    position: absolute;
+    top: -100px;
+    left: -50px;
+    animation: rotate-move 10s linear 0s infinite;
+}
+
+.circle2 {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+animation: move-left-down 10s linear 0s infinite;
+}
+
+.circle3 {
+    position: absolute;
+    bottom: -30px;
+    left: -50px;
+    animation: move-up-left 8s linear 0s infinite;
+}
+
+.circle-bordered {
+    position: absolute;
+    bottom: -30px;
+    left: 250px;
+    animation: move-right 15s linear 0s infinite;
+}
+
+
+.circle-dashed-border {
+    position: absolute;
+    bottom: -180px;
+    right: -100px;
+    animation: rotation 10s linear 0s infinite;
+}
+
+.octagon {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    animation: rotate-move 10s linear 0s infinite alternate-reverse;
+}
+
+.triangle {
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    animation: move-right 25s linear 0s infinite;
+}
+
+
+
+
+@keyframes rotate-move{
+    0%{
+        transform: translate(0,0) rotate(0);
+    }
+    50%{
+        transform: translate(80px,200px) rotate(180deg);
+    }
+    100%{
+        transform: translate(0,0) rotate(359deg);
+    }
+}
+@keyframes move-left-down{
+    0%{
+        transform: translate(0,0) rotate(0);
+    }
+    50%{
+        transform: translate(-180px,200px) rotate(180deg);
+    }
+    100%{
+        transform: translate(0,0) rotate(359deg);
+    }
+}
+@keyframes move-up-left{
+    0%{
+        transform: translate(0,0) ;
+    }
+    50%{
+        transform: translate(40px,80px) ;
+    }
+    100%{
+        transform: translate(0,0) ;
+    }
+}
+@keyframes move-right{
+    0%{
+        transform: translateX(0) ;
+    }
+    50%{
+        transform: translateX(230%) ;
+    }
+    100%{
+        transform: translateX(0) ;
+    }
+}
+@keyframes rotation{
+    0%{
+        transform: rotate(0)
+        
+    }
+    100%{
+        transform: rotate(359deg);
+    }
+}
+.business {
+    background: linear-gradient(10deg, #d9807f 20%,#fbc998 70%,#fff 70%);
+}
+.business-left {
+    width: 49%;
+    display: inline-block;
+    vertical-align: top;
+}
+.business-right {
+    width: 49%;
+    display: inline-block;
+}
+.business-right img{
+    height: 100%;
+    margin-left: 15px;
+}
+.business-text {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 10px 10px #de6262;
+}
+.servises {
+    background: linear-gradient(160deg,#d9807f 50%,#fff 50%);
+}
+.white-title {
+    color: white;
+}
+.servises-card {
+    background: white;
+    border-radius: 20px ;
+    border: 3px solid #fccb9a;
+   text-align: center;
+   width: 25%;
+   aspect-ratio: 1 / 1.5;
+   display: inline-block;
+   margin: 0 4%;
+   vertical-align: top;
+   padding: 20px;
+}
+.servises-card img{
+    width: 70%;
+    margin-bottom: 20px;
+}
+.servises-card-title {
+    font-size: 25px;
+
+}
+.servises-hr {
+    width: 60%;
+    border: 1px solid #d98580;
+    margin: 15px auto;
+}
+.servises-card-text {
+}
+
+.advantages {
+    position: relative;
+}
+.advantages-content {
+}
+.advantages-card {
+     background: white;
+    border-radius: 15px ;
+    border: 3px solid #fccb9a;
+    width: 70%;
+    margin: 0 auto 30px;
+    padding: 20px;    
+    position: relative;
+    box-shadow: 15px 15px #de6262;
+}
+.advantages-card-1{
+    right: 40px;
+}
+.advantages-card-2{
+    left: 60px;
+}
+.advantages-title {
+    margin-bottom: 15px;
+}
+.advantages-list {
+    margin-left: 20px;
+    list-style: circle;
+}
+.advantages-item {
+}
+.advantages-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.advantages-bg-1 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.advantages-bg-2 {
+    position: sticky;
+    left: 0;
+    top: 87px;
+}
+.portfolio {
+}
+.section-title {
+}
+.portfolio-items {
+    height: 600px;
+    width: 100%;
+}
+.portfolio-mobile{
+    display: none;
+}
+.portfolio-item {
+    border:5px solid #de6262 ;
+    border-radius: 30px;
+    transition: 2s;
+}
+.portfolio-item:hover{
+    transform: scale(0.9);
+}
+.p-item-1 {
+    background: url("img/portfolio/site1.png")  center/cover no-repeat;
+}
+.p-item-2 {
+    background: url("img/portfolio/site2.png")  center/cover no-repeat;
+}
+.p-item-3 {
+    background: url("img/portfolio/site3.png")  center/cover no-repeat;
+}
+.p-item-4 {
+    background: url("img/portfolio/site4.png")  center/cover no-repeat;
+}
+
+.footer {
+    background: linear-gradient(#d98580, #fccb9a);
+    padding: 100px 0;
+    text-align: center;
+    
+}
+.footer-button {
+      color: black;
+    background: white;
+ text-decoration: none;
+    padding: 30px 80px;
+    border-radius: 50px;
+    box-shadow: 10px 10px #de6262;
+    margin-top: 15px;
+    display: inline-block;
+}
+@media(max-width:1024px){
+    .business-right img{
+        height: auto;
+        width: 100%;
+    }
+    .header-title{
+        font-size: 80px;
+    }
+    .menu-item{
+        font-size: 20px;
+    }
+
+}
+@media (max-width:768px){
+    .menu-item{
+        display: block;
+    }
+    .header-title{
+        width: auto;
+    }
+    .business-right{
+        width: 100%;
+    }
+    .business-left{
+        width: 100%;
+    }
+    .servises-card{
+        margin: 30px auto;
+        width: 60%;
+        display: block;
+    }
+    .portfolio-items{
+        display: none;
+    }
+    .portfolio-item{
+        height: 300px;
+        margin-bottom: 20px;
+    }
+    .portfolio-mobile{
+        display: block;
+    }
+    
+}
+@media(max-width:500px){
+    .servises-card{
+        width: 95%;
+    }
+}
